@@ -1,0 +1,99 @@
+{
+    "info": {
+        "company": "Primo Shop",
+        "description": "Premium beauty and skincare products",
+        "lastUpdated": "2023-10-15"
+    },
+    "categories": [
+        {
+            "name": "Makeup Kits",
+            "products": [
+                {
+                    "id": "makeup1",
+                    "name": "Complete Makeup Pro Kit",
+                    "category": "Makeup Kits",
+                    "description": "Professional makeup kit with 12 essential products including foundation, concealer, eyeshadow palette, lipsticks, and brushes",
+                    "price": 89.99,
+                    "originalPrice": 89.99,
+                    "tag": "Best Seller",
+                    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=400&h=300&fit=crop"
+                },
+                {
+                    "id": "makeup2",
+                    "name": "Luxury Makeup Collection",
+                    "category": "Makeup Kits",
+                    "description": "Premium makeup set with high-end cosmetics and professional tools",
+                    "price": 129.99,
+                    "originalPrice": 129.99,
+                    "tag": "Luxury",
+                    "image": "https://images.unsplash.com/photo-1556228577-2f9d0e4b7c9a?w=400&h=300&fit=crop"
+                },
+                {
+                    "id": "makeup3",
+                    "name": "Everyday Beauty Kit",
+                    "category": "Makeup Kits",
+                    "description": "Perfect for daily use with natural-looking products",
+                    "price": 59.99,
+                    "originalPrice": 59.99,
+                    "tag": "Everyday",
+                    "image": "https://images.unsplash.com/photo-1585487000127-20c6a5d60c0d?w=400&h=300&fit=crop"
+                },
+                {
+                    "id": "makeup4",
+                    "name": "Bridal Makeup Collection",
+                    "category": "Makeup Kits",
+                    "description": "Special collection for bridal makeup with long-lasting formulas",
+                    "price": 149.99,
+                    "originalPrice": 149.99,
+                    "tag": "Bridal",
+                    "image": "https://images.unsplash.com/photo-1585487000147-4d5c24cd19a3?w=400&h=300&fit=crop"
+                }
+            ]
+        },
+        {
+            "name": "Skincare",
+            "products": [
+                {
+                    "id": "skin1",
+                    "name": "Rose Water Toner",
+                    "category": "Skincare",
+                    "description": "Natural rose water toner for hydration and refreshing the skin",
+                    "price": 24.99,
+                    "originalPrice": 24.99,
+                    "tag": "Organic",
+                    "image": "https://images.unsplash.com/photo-1556228578-6dde15d8655f?w=400&h=300&fit=crop"
+                },
+                {
+                    "id": "skin2",
+                    "name": "Vitamin C Serum",
+                    "category": "Skincare",
+                    "description": "Brightening serum with vitamin C for radiant skin",
+                    "price": 32.99,
+                    "originalPrice": 32.99,
+                    "tag": "Anti-Aging",
+                    "image": "https://images.unsplash.com/photo-1556228577-1d19c6cf2a75?w=400&h=300&fit=crop"
+                },
+                {
+                    "id": "skin3",
+                    "name": "Hyaluronic Acid Moisturizer",
+                    "category": "Skincare",
+                    "description": "Deep hydration moisturizer with hyaluronic acid",
+                    "price": 28.99,
+                    "originalPrice": 28.99,
+                    "tag": "Hydration",
+                    "image": "https://images.unsplash.com/photo-1556228577-2f9d0e4b7c9a?w=400&h=300&fit=crop"
+                },
+                {
+                    "id": "skin4",
+                    "name": "Retinol Night Cream",
+                    "category": "Skincare",
+                    "description": "Anti-aging night cream with retinol complex",
+                    "price": 42.99,
+                    "originalPrice": 42.99,
+                    "tag": "Anti-Aging",
+                    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=300&fit=crop"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE products [
+    <!ELEMENT products (info, categories)>
+    <!ELEMENT info (company, description, lastUpdated)>
+    <!ELEMENT company (#PCDATA)>
+    <!ELEMENT description (#PCDATA)>
+    <!ELEMENT lastUpdated (#PCDATA)>
+    <!ELEMENT categories (category+)>
+    <!ELEMENT category (name, products)>
+    <!ELEMENT name (#PCDATA)>
+    <!ELEMENT products (product+)>
+    <!ELEMENT product (name, category, description, price, tag, image)>
+    <!ELEMENT category (#PCDATA)>
+    <!ELEMENT price (#PCDATA)>
+    <!ELEMENT tag (#PCDATA)>
+    <!ELEMENT image (#PCDATA)>
+    <!ATTLIST product id ID #REQUIRED>
+]>
+<products>
+    <info>
+        <company>Primo Shop</company>
+        <description>Premium beauty and skincare products</description>
+        <lastUpdated>2023-10-15</lastUpdated>
+    </info>
+    <categories>
+        <category>
+            <name>Makeup Kits</name>
+            <products>
+                <product id="makeup1">
+                    <name>Complete Makeup Pro Kit</name>
+                    <category>Makeup Kits</category>
+                    <description>Professional makeup kit with 12 essential products</description>
+                    <price>$89.99</price>
+                    <tag>Best Seller</tag>
+                    <image>https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=400&h=300&fit=crop</image>
+                </product>
+                <product id="makeup2">
+                    <name>Luxury Makeup Collection</name>
+                    <category>Makeup Kits</category>
+                    <description>Premium makeup set with high-end cosmetics</description>
+                    <price>$129.99</price>
+                    <tag>Luxury</tag>
+                    <image>https://images.unsplash.com/photo-1556228577-2f9d0e4b7c9a?w=400&h=300&fit=crop</image>
+                </product>
+            </products>
+        </category>
+        <category>
+            <name>Skincare</name>
+            <products>
+                <product id="skin1">
+                    <name>Rose Water Toner</name>
+                    <category>Skincare</category>
+                    <description>Natural rose water toner for hydration</description>
+                    <price>$24.99</price>
+                    <tag>Organic</tag>
+                    <image>https://images.unsplash.com/photo-1556228578-6dde15d8655f?w=400&h=300&fit=crop</image>
+                </product>
+                <product id="skin2">
+                    <name>Vitamin C Serum</name>
+                    <category>Skincare</category>
+                    <description>Brightening serum with vitamin C</description>
+                    <price>$32.99</price>
+                    <tag>Anti-Aging</tag>
+                    <image>https://images.unsplash.com/photo-1556228577-1d19c6cf2a75?w=400&h=300&fit=crop</image>
+                </product>
+            </products>
+        </category>
+    </categories>
+</products>
